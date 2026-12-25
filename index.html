@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="icon" href="data:,">
+  <title>Client handover · Domain and email</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <header>
+    <strong><svg width="33" height="25" viewBox="0 0 33 25" fill="none" aria-hidden="true">
+      <rect x="1" y="5" width="26" height="19" rx="3" stroke="currentColor" stroke-width="2"/>
+      <path d="M2 6l12 10L26 6" stroke="currentColor" stroke-width="2"/>
+      <circle cx="27" cy="6" r="5.5" fill="#2345eb" stroke="white" stroke-width="2"/>
+    </svg>Client handover</strong>
+    <button id="print" type="button">Print / save PDF</button>
+  </header>
+  <main>
+    <h1>Domain <i>&amp;</i> email</h1>
+    <p>One new standard .com in the client’s name, with 15 GB per mailbox.</p>
+    <section class="sheet" aria-label="Mailbox plan">
+      <div class="controls">
+        <fieldset>
+          <legend>How many separate inboxes?</legend>
+          <p id="hint">Count individual logins. Aliases that share a mailbox count once.</p>
+          <div class="numbers">
+            <label><input type="radio" name="count" value="1"><span>1</span></label>
+            <label><input type="radio" name="count" value="2" checked><span>2</span></label>
+            <label><input type="radio" name="count" value="3"><span>3</span></label>
+            <label><input type="radio" name="count" value="4"><span>4</span></label>
+            <label><input type="radio" name="count" value="5"><span>5</span></label>
+          </div>
+        </fieldset>
+        <button id="estimate" type="button">Get estimate</button>
+        <small>Only the inbox count and a generic builder label go to Dot &amp; Inbox. No client details needed.</small>
+      </div>
+      <div class="quote">
+        <div class="eyebrow">Dot &amp; Inbox · Pre-launch</div>
+        <h2 id="scope">2 independent inboxes</h2>
+        <div role="status" aria-live="polite">
+          <p id="message">Request a dated estimate for the first year, renewal and two years combined.</p>
+          <dl id="totals" hidden>
+            <div><dt>First 12 months</dt><dd id="first"></dd></div>
+            <div><dt>Annual renewal</dt><dd id="renew"></dd></div>
+            <div><dt>Two years</dt><dd id="both"></dd></div>
+          </dl>
+        </div>
+        <p class="terms">Orders are closed. Availability is unchecked. Prices may change and renewal needs fresh approval.</p>
+        <a id="brief" href="https://dot-and-inbox.wasimt.chatgpt.site/quote/2/" target="_blank" rel="noopener noreferrer">Open the supplier brief</a>
+      </div>
+    </section>
+    <section class="plan">
+      <h2>Handover checklist</h2>
+      <p>For the client and the site builder to check together. This sheet performs no setup or verification.</p>
+      <ul>
+        <li>Confirm availability, final price and renewal terms before paying.</li>
+        <li>Record the client as domain holder and confirm their recovery access.</li>
+        <li>Check the website still loads after setting up DNS and email authentication.</li>
+        <li>Test sending and receiving with an external address for every mailbox.</li>
+        <li>Hand over account access securely and agree who will approve renewal.</li>
+      </ul>
+    </section>
+    <footer>Existing domains, premium names, transfers, mail migration and web hosting are excluded.</footer>
+    <noscript>Enable JavaScript to retrieve prices. You can still print the checklist.</noscript>
+  </main>
+</body>
+</html>
